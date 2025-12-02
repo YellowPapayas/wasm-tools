@@ -1,0 +1,79 @@
+{
+  "worlds": [],
+  "interfaces": [
+    {
+      "name": "empty-parentheses",
+      "types": {
+        "empty-test": 0,
+        "nested-multi": 1,
+        "same": 2
+      },
+      "functions": {},
+      "package": 0
+    }
+  ],
+  "types": [
+    {
+      "name": "empty-test",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "empty",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "nested-multi",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "empty_nested",
+          "()"
+        ],
+        [
+          "empty_multi",
+          "() () ()"
+        ]
+      ]
+    },
+    {
+      "name": "same",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "empty_same",
+          ""
+        ],
+        [
+          "empty_same",
+          ""
+        ]
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "name": "foo:annotations-empty-parentheses",
+      "interfaces": {
+        "empty-parentheses": 0
+      },
+      "worlds": {}
+    }
+  ]
+}

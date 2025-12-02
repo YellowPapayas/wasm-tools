@@ -1,0 +1,95 @@
+{
+  "worlds": [],
+  "interfaces": [
+    {
+      "name": "annotations-attributes-comments",
+      "types": {
+        "annotations-attributes": 0,
+        "annotations-comments": 1,
+        "everything": 2
+      },
+      "functions": {},
+      "package": 0
+    }
+  ],
+  "types": [
+    {
+      "name": "annotations-attributes",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "stability": {
+        "unstable": {
+          "feature": "active"
+        }
+      },
+      "annotations": [
+        [
+          "annotation",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "annotations-comments",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "docs": {
+        "contents": "this is a comment\nthis is another comment"
+      },
+      "annotations": [
+        [
+          "annotation",
+          "a"
+        ],
+        [
+          "different_annotation",
+          "b"
+        ]
+      ]
+    },
+    {
+      "name": "everything",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "docs": {
+        "contents": "* first we have to put comments\n  multi-line comments should work */"
+      },
+      "stability": {
+        "unstable": {
+          "feature": "active"
+        }
+      },
+      "annotations": [
+        [
+          "annotations",
+          "last"
+        ],
+        [
+          "another_annotation",
+          ""
+        ]
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "name": "foo:annotations-attributes-comments",
+      "interfaces": {
+        "annotations-attributes-comments": 0
+      },
+      "worlds": {}
+    }
+  ]
+}

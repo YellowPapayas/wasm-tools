@@ -1,0 +1,7 @@
+package foo:bar;
+
+interface foo {
+  #before_attribute
+  @unstable(feature = active)
+  type bar = u32;
+}

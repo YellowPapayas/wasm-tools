@@ -1,0 +1,71 @@
+{
+  "worlds": [],
+  "interfaces": [
+    {
+      "name": "nested-parentheses",
+      "types": {
+        "single-nest": 0,
+        "multi-nest": 1,
+        "deep-nest": 2
+      },
+      "functions": {},
+      "package": 0
+    }
+  ],
+  "types": [
+    {
+      "name": "single-nest",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "nested",
+          "(test)"
+        ]
+      ]
+    },
+    {
+      "name": "multi-nest",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "nested",
+          "(a) (b) (c)"
+        ]
+      ]
+    },
+    {
+      "name": "deep-nest",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "nested",
+          "(a, (b)) ((c), ((d), e))"
+        ]
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "name": "foo:annotations-nested-parentheses",
+      "interfaces": {
+        "nested-parentheses": 0
+      },
+      "worlds": {}
+    }
+  ]
+}

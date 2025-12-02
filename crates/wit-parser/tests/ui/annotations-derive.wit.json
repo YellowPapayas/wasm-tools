@@ -19,22 +19,20 @@
             }
           ],
           "result": "u64",
-          "annotations": {
-            "contents": [
-              [
-                "trace_calls",
-                ""
-              ],
-              [
-                "memoize",
-                ""
-              ],
-              [
-                "cache_result",
-                "ttl = 60"
-              ]
+          "annotations": [
+            [
+              "trace_calls",
+              ""
+            ],
+            [
+              "memoize",
+              ""
+            ],
+            [
+              "cache_result",
+              "ttl = 60"
             ]
-          }
+          ]
         },
         "process-buffer": {
           "name": "process-buffer",
@@ -46,22 +44,20 @@
             }
           ],
           "result": "u32",
-          "annotations": {
-            "contents": [
-              [
-                "zero_copy",
-                ""
-              ],
-              [
-                "non_null",
-                "data"
-              ],
-              [
-                "min_length",
-                "data, 1"
-              ]
+          "annotations": [
+            [
+              "zero_copy",
+              ""
+            ],
+            [
+              "non_null",
+              "data"
+            ],
+            [
+              "min_length",
+              "data, 1"
             ]
-          }
+          ]
         },
         "authenticate": {
           "name": "authenticate",
@@ -77,18 +73,16 @@
             }
           ],
           "result": "bool",
-          "annotations": {
-            "contents": [
-              [
-                "rate_limit",
-                "100, per_second"
-              ],
-              [
-                "log_params",
-                ""
-              ]
+          "annotations": [
+            [
+              "rate_limit",
+              "100, per_second"
+            ],
+            [
+              "log_params",
+              ""
             ]
-          }
+          ]
         }
       },
       "docs": {
@@ -106,42 +100,36 @@
             {
               "name": "username",
               "type": "string",
-              "annotations": {
-                "contents": [
-                  [
-                    "non_empty",
-                    ""
-                  ],
-                  [
-                    "max_length",
-                    "255"
-                  ]
+              "annotations": [
+                [
+                  "non_empty",
+                  ""
+                ],
+                [
+                  "max_length",
+                  "255"
                 ]
-              }
+              ]
             },
             {
               "name": "email",
               "type": "string",
-              "annotations": {
-                "contents": [
-                  [
-                    "email_format",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "email_format",
+                  ""
                 ]
-              }
+              ]
             },
             {
               "name": "age",
               "type": "u8",
-              "annotations": {
-                "contents": [
-                  [
-                    "range",
-                    "18, 120"
-                  ]
+              "annotations": [
+                [
+                  "range",
+                  "18, 120"
                 ]
-              }
+              ]
             }
           ]
         }
@@ -149,18 +137,16 @@
       "owner": {
         "interface": 0
       },
-      "annotations": {
-        "contents": [
-          [
-            "derive",
-            "Debug, Clone"
-          ],
-          [
-            "validate_utf8",
-            ""
-          ]
+      "annotations": [
+        [
+          "derive",
+          "Debug, Clone"
+        ],
+        [
+          "validate_utf8",
+          ""
         ]
-      }
+      ]
     },
     {
       "name": "vector3",
@@ -170,38 +156,32 @@
             {
               "name": "x",
               "type": "f32",
-              "annotations": {
-                "contents": [
-                  [
-                    "finite",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "finite",
+                  ""
                 ]
-              }
+              ]
             },
             {
               "name": "y",
               "type": "f32",
-              "annotations": {
-                "contents": [
-                  [
-                    "finite",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "finite",
+                  ""
                 ]
-              }
+              ]
             },
             {
               "name": "z",
               "type": "f32",
-              "annotations": {
-                "contents": [
-                  [
-                    "finite",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "finite",
+                  ""
                 ]
-              }
+              ]
             }
           ]
         }
@@ -209,22 +189,20 @@
       "owner": {
         "interface": 0
       },
-      "annotations": {
-        "contents": [
-          [
-            "derive",
-            "Debug, Copy, Clone"
-          ],
-          [
-            "repr",
-            "C"
-          ],
-          [
-            "align",
-            "16"
-          ]
+      "annotations": [
+        [
+          "derive",
+          "Debug, Copy, Clone"
+        ],
+        [
+          "repr",
+          "C"
+        ],
+        [
+          "align",
+          "16"
         ]
-      }
+      ]
     },
     {
       "name": "feature-flags",
@@ -233,36 +211,30 @@
           "flags": [
             {
               "name": "ai-mode",
-              "annotations": {
-                "contents": [
-                  [
-                    "experimental",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "experimental",
+                  ""
                 ]
-              }
+              ]
             },
             {
               "name": "legacy-api",
-              "annotations": {
-                "contents": [
-                  [
-                    "deprecated",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "deprecated",
+                  ""
                 ]
-              }
+              ]
             },
             {
               "name": "core-features",
-              "annotations": {
-                "contents": [
-                  [
-                    "stable",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "stable",
+                  ""
                 ]
-              }
+              ]
             }
           ]
         }
@@ -270,14 +242,12 @@
       "owner": {
         "interface": 0
       },
-      "annotations": {
-        "contents": [
-          [
-            "derive",
-            "Debug"
-          ]
+      "annotations": [
+        [
+          "derive",
+          "Debug"
         ]
-      }
+      ]
     },
     {
       "name": null,
