@@ -1,0 +1,5 @@
+unclosed parentheses
+     --> tests/ui/parse-fail/annotations-unclosed2.wit:6:2
+      |
+    6 | }
+      |  ^

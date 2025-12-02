@@ -1,0 +1,16 @@
+package foo:multiple-annotations;
+
+interface multiple-annotations {
+  #same
+  #same
+  type same-annotation = u32;
+
+  #same_label(a)
+  #same_label(b)
+  #same_label(c)
+  type same-label = u32;
+
+  #different_label
+  #separate_label(with parentheses)
+  type different-labels = u32;
+}

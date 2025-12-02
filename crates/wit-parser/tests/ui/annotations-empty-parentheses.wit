@@ -1,0 +1,14 @@
+package foo:annotations-empty-parentheses;
+
+interface empty-parentheses {
+  #empty()
+  type empty-test = u32;
+
+  #empty_nested(())
+  #empty_multi(() () ())
+  type nested-multi = u32;
+
+  #empty_same
+  #empty_same()
+  type same = u32;
+}

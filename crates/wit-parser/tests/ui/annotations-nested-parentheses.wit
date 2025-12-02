@@ -1,0 +1,12 @@
+package foo:annotations-nested-parentheses;
+
+interface nested-parentheses {
+  #nested((test))
+  type single-nest = u32;
+
+  #nested((a) (b) (c))
+  type multi-nest = u32;
+
+  #nested((a, (b)) ((c), ((d), e)))
+  type deep-nest = u32;
+}

@@ -1,0 +1,20 @@
+package foo:annotations-attributes-comments;
+
+interface annotations-attributes-comments {
+  @unstable(feature = active)
+  #annotation
+  type annotations-attributes = u32;
+
+  // this is a comment
+  // this is another comment
+  #annotation(a)
+  #different_annotation(b)
+  type annotations-comments = u32;
+
+  /* first we have to put comments
+  multi-line comments should work */
+  @unstable(feature = active)
+  #annotations(last)
+  #another_annotation
+  type everything = u32;
+}

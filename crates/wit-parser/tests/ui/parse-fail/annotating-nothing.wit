@@ -1,0 +1,6 @@
+package foo:bar;
+
+interface foo {
+    type bar = u32;
+    #nothing
+}

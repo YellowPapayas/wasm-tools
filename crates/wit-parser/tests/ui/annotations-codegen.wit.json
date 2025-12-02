@@ -21,14 +21,12 @@
             }
           ],
           "result": 8,
-          "annotations": {
-            "contents": [
-              [
-                "preallocate",
-                "capacity = 1024"
-              ]
+          "annotations": [
+            [
+              "preallocate",
+              "capacity = 1024"
             ]
-          }
+          ]
         },
         "[method]cache.get": {
           "name": "[method]cache.get",
@@ -46,22 +44,20 @@
             }
           ],
           "result": 5,
-          "annotations": {
-            "contents": [
-              [
-                "hot",
-                ""
-              ],
-              [
-                "inline",
-                "always"
-              ],
-              [
-                "likely",
-                "result = some"
-              ]
+          "annotations": [
+            [
+              "hot",
+              ""
+            ],
+            [
+              "inline",
+              "always"
+            ],
+            [
+              "likely",
+              "result = some"
             ]
-          }
+          ]
         },
         "[method]cache.clear": {
           "name": "[method]cache.clear",
@@ -74,18 +70,16 @@
               "type": 4
             }
           ],
-          "annotations": {
-            "contents": [
-              [
-                "cold",
-                ""
-              ],
-              [
-                "unlikely",
-                ""
-              ]
+          "annotations": [
+            [
+              "cold",
+              ""
+            ],
+            [
+              "unlikely",
+              ""
             ]
-          }
+          ]
         },
         "[method]cache.get-instance": {
           "name": "[method]cache.get-instance",
@@ -99,18 +93,16 @@
             }
           ],
           "result": 8,
-          "annotations": {
-            "contents": [
-              [
-                "thread_safe",
-                ""
-              ],
-              [
-                "atomic",
-                ""
-              ]
+          "annotations": [
+            [
+              "thread_safe",
+              ""
+            ],
+            [
+              "atomic",
+              ""
             ]
-          }
+          ]
         },
         "serialize-data": {
           "name": "serialize-data",
@@ -122,18 +114,16 @@
             }
           ],
           "result": 0,
-          "annotations": {
-            "contents": [
-              [
-                "compress",
-                "algorithm = \"lz4\""
-              ],
-              [
-                "max_size",
-                "1048576"
-              ]
+          "annotations": [
+            [
+              "compress",
+              "algorithm = \"lz4\""
+            ],
+            [
+              "max_size",
+              "1048576"
             ]
-          }
+          ]
         },
         "fetch-remote": {
           "name": "fetch-remote",
@@ -145,18 +135,16 @@
             }
           ],
           "result": 6,
-          "annotations": {
-            "contents": [
-              [
-                "retry",
-                "attempts = 3, backoff = \"exponential\""
-              ],
-              [
-                "timeout",
-                "5000"
-              ]
+          "annotations": [
+            [
+              "retry",
+              "attempts = 3, backoff = \"exponential\""
+            ],
+            [
+              "timeout",
+              "5000"
             ]
-          }
+          ]
         },
         "process-batch": {
           "name": "process-batch",
@@ -168,39 +156,35 @@
             }
           ],
           "result": "u32",
-          "annotations": {
-            "contents": [
-              [
-                "benchmark",
-                ""
-              ],
-              [
-                "perf_metric",
-                "\"processing_time\""
-              ],
-              [
-                "trace_entry",
-                ""
-              ],
-              [
-                "trace_exit",
-                ""
-              ]
+          "annotations": [
+            [
+              "benchmark",
+              ""
+            ],
+            [
+              "perf_metric",
+              "\"processing_time\""
+            ],
+            [
+              "trace_entry",
+              ""
+            ],
+            [
+              "trace_exit",
+              ""
             ]
-          }
+          ]
         }
       },
       "docs": {
         "contents": "Performance hints:\n    - #stack_allocated, #lazy_init, #preallocate for memory management\n    - #hot, #cold, #likely, #unlikely for optimization hints\n    - #compress, #retry, #timeout for I/O operations\n    - #benchmark, #perf_metric, #trace_entry/exit for profiling"
       },
-      "annotations": {
-        "contents": [
-          [
-            "cfg",
-            "feature = \"advanced\""
-          ]
+      "annotations": [
+        [
+          "cfg",
+          "feature = \"advanced\""
         ]
-      },
+      ],
       "package": 0
     }
   ],
@@ -211,22 +195,20 @@
         "list": "u8"
       },
       "owner": null,
-      "annotations": {
-        "contents": [
-          [
-            "derive",
-            "Debug"
-          ],
-          [
-            "stack_allocated",
-            ""
-          ],
-          [
-            "size",
-            "64"
-          ]
+      "annotations": [
+        [
+          "derive",
+          "Debug"
+        ],
+        [
+          "stack_allocated",
+          ""
+        ],
+        [
+          "size",
+          "64"
         ]
-      }
+      ]
     },
     {
       "name": "small-buffer",
@@ -247,22 +229,20 @@
       "owner": {
         "interface": 0
       },
-      "annotations": {
-        "contents": [
-          [
-            "derive",
-            "Debug"
-          ],
-          [
-            "stack_allocated",
-            ""
-          ],
-          [
-            "size",
-            "64"
-          ]
+      "annotations": [
+        [
+          "derive",
+          "Debug"
+        ],
+        [
+          "stack_allocated",
+          ""
+        ],
+        [
+          "size",
+          "64"
         ]
-      }
+      ]
     },
     {
       "name": "cache",
@@ -270,18 +250,16 @@
       "owner": {
         "interface": 0
       },
-      "annotations": {
-        "contents": [
-          [
-            "derive",
-            "Debug, Clone"
-          ],
-          [
-            "lazy_init",
-            ""
-          ]
+      "annotations": [
+        [
+          "derive",
+          "Debug, Clone"
+        ],
+        [
+          "lazy_init",
+          ""
         ]
-      }
+      ]
     },
     {
       "name": "log-level",
@@ -290,50 +268,42 @@
           "cases": [
             {
               "name": "trace",
-              "annotations": {
-                "contents": [
-                  [
-                    "cold",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "cold",
+                  ""
                 ]
-              }
+              ]
             },
             {
               "name": "debug",
-              "annotations": {
-                "contents": [
-                  [
-                    "cold",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "cold",
+                  ""
                 ]
-              }
+              ]
             },
             {
               "name": "info",
-              "annotations": {
-                "contents": [
-                  [
-                    "hot",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "hot",
+                  ""
                 ]
-              }
+              ]
             },
             {
               "name": "warn"
             },
             {
               "name": "error",
-              "annotations": {
-                "contents": [
-                  [
-                    "unlikely",
-                    ""
-                  ]
+              "annotations": [
+                [
+                  "unlikely",
+                  ""
                 ]
-              }
+              ]
             }
           ]
         }
@@ -341,18 +311,16 @@
       "owner": {
         "interface": 0
       },
-      "annotations": {
-        "contents": [
-          [
-            "derive",
-            "Debug, Copy, Clone"
-          ],
-          [
-            "repr",
-            "u32"
-          ]
+      "annotations": [
+        [
+          "derive",
+          "Debug, Copy, Clone"
+        ],
+        [
+          "repr",
+          "u32"
         ]
-      }
+      ]
     },
     {
       "name": null,

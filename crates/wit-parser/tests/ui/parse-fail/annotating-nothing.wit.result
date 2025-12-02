@@ -1,0 +1,5 @@
+expected `type`, `resource` or `func`, found '}'
+     --> tests/ui/parse-fail/annotating-nothing.wit:6:1
+      |
+    6 | }
+      | ^

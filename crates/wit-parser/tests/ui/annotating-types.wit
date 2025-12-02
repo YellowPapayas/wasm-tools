@@ -1,0 +1,167 @@
+package foo:types;
+
+interface types {
+  #test
+  type t1 = u8;
+  #test
+  type t2 = u16;
+  #test
+  type t3 = u32;
+  #test
+  type t4 = u64;
+  #test
+  type t5 = s8;
+  #test
+  type t6 = s16;
+  #test
+  type t7 = s32;
+  #test
+  type t8 = s64;
+  #test
+  type t9a = f32;
+  #test
+  type t9b = f32;
+  #test
+  type t10a = f64;
+  #test
+  type t10b = f64;
+  #test
+  type t11 = char;
+  #test
+  type t12 = list<char>;
+  #test
+  type t13 = string;
+  #test
+  type t14 = option<u32>;
+  #test
+  type t15 = result<u32, u32>;
+  #test
+  type t16 = result<_, u32>;
+  #test
+  type t17 = result<u32>;
+  #test
+  type t18 = result;
+  #test
+  record t20 {}
+  #test
+  record t21 {
+    #test
+    a: u32 
+  }
+  #test
+  record t22 { 
+    #test
+    a: u32, 
+  }
+  #test
+  record t23 {
+    #test_a
+    a: u32,
+    #test_b(b)
+    b: u64 
+  }
+  #test
+  record t24 { 
+    a: u32,
+    #only_b
+    b: u64,
+  }
+  #test
+  record t25 { 
+    x: u32 
+  }
+  #test
+  record %record {}
+  #test
+  type t26 = tuple<>;
+  #test
+  type t27 = tuple<u32>;
+  #test
+  type t28 = tuple<u32,>;
+  #test
+  type t29 = tuple<u32, u64>;
+  #test
+  flags t30 {}
+  #test
+  flags t31 { 
+    #only_a
+    a, 
+    b, 
+    #only_c
+    c 
+  }
+  #test
+  flags t32 { 
+    a, 
+    #only_b
+    b, 
+    c, 
+  }
+  #test
+  variant t33 { 
+    #test
+    a 
+  }
+  #test
+  variant t34 {
+    #test 
+    a, 
+    #test
+    b 
+  }
+  variant t35 {
+    #test 
+    a, 
+    #different
+    b, 
+  }
+  #test
+  variant t36 {
+    #test 
+    a, 
+    #test
+    b(u32), 
+  }
+  #test
+  variant t37 { 
+    a, 
+    #only_b
+    b(option<u32>), 
+  }
+  #test
+  enum t41 { 
+    #test
+    a, 
+    #test
+    b, 
+    #test
+    c 
+  }
+  enum t42 { 
+    a, 
+    #only_b
+    b, 
+    #only_c
+    c, 
+  }
+  #test
+  type t43 = bool;
+  #test
+  type t44 = string;
+  #test
+  type t45 = list<list<list<t32>>>;
+  #test
+  type t46 = t44;
+  #test
+  type t47 = %t44;
+  #test
+  type t48 = stream<u32>;
+  #test
+  type t49 = future<u32>;
+  #test
+  type t50 = future;
+  #test
+  type t51a = list<u32, 4>;
+  #test
+  type t51b = list<list<u32, 4>, 2>;
+}

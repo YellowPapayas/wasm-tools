@@ -1,0 +1,87 @@
+{
+  "worlds": [],
+  "interfaces": [
+    {
+      "name": "multiple-annotations",
+      "types": {
+        "same-annotation": 0,
+        "same-label": 1,
+        "different-labels": 2
+      },
+      "functions": {},
+      "package": 0
+    }
+  ],
+  "types": [
+    {
+      "name": "same-annotation",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "same",
+          ""
+        ],
+        [
+          "same",
+          ""
+        ]
+      ]
+    },
+    {
+      "name": "same-label",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "same_label",
+          "a"
+        ],
+        [
+          "same_label",
+          "b"
+        ],
+        [
+          "same_label",
+          "c"
+        ]
+      ]
+    },
+    {
+      "name": "different-labels",
+      "kind": {
+        "type": "u32"
+      },
+      "owner": {
+        "interface": 0
+      },
+      "annotations": [
+        [
+          "different_label",
+          ""
+        ],
+        [
+          "separate_label",
+          "with parentheses"
+        ]
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "name": "foo:multiple-annotations",
+      "interfaces": {
+        "multiple-annotations": 0
+      },
+      "worlds": {}
+    }
+  ]
+}

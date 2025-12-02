@@ -1,0 +1,5 @@
+expected `type`, `resource` or `func`, found `@`
+     --> tests/ui/parse-fail/annotation-bad-order.wit:5:3
+      |
+    5 |   @unstable(feature = active)
+      |   ^

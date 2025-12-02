@@ -1,0 +1,6 @@
+package foo:bar;
+
+interface foo {
+  #nested_unclosed((text ((space) filler))
+  type bar = u32;
+}
